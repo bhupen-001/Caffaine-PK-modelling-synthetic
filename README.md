@@ -6,7 +6,7 @@
 
 This project demonstrates a reproducible classical pharmacokinetic (PK) workflow using a simulated oral caffeine dataset for 30 hypothetical subjects. The dataset is generated with a known one-compartment model with first-order absorption and elimination, inter-individual variability in PK parameters, and additive-plus-proportional measurement error.
 
-The project is designed to teach the complete workflow:
+The project workflow:
 
 1. Generate and document synthetic concentration-time observations.
 2. Perform exploratory data analysis.
