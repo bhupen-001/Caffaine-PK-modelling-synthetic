@@ -6,6 +6,28 @@
 
 This project demonstrates a reproducible classical pharmacokinetic (PK) workflow using a simulated oral caffeine dataset for 30 hypothetical subjects. The dataset is generated with a known one-compartment model with first-order absorption and elimination, inter-individual variability in PK parameters, and additive-plus-proportional measurement error.
 
+## Repository structure
+
+```text
+.
+├── README.md
+├── LICENSE
+├── CITATION.cff
+├── requirements.txt
+├── environment.yml
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── metadata/
+├── scripts/
+├── src/
+├── results/
+│   ├── figures/
+│   ├── tables/
+│   └── parameters/
+└── tests/
+```
+
 The project workflow:
 
 1. Generate and document synthetic concentration-time observations.
@@ -144,27 +166,6 @@ A numerical summary and interpretation of the current generated results is avail
 5. The residual-error and inter-individual variability assumptions are known by construction and are not estimated as a full hierarchical model here.
 6. This project is educational and is not intended for dosing decisions, clinical care, or regulatory submissions.
 
-## Repository structure
-
-```text
-.
-├── README.md
-├── LICENSE
-├── CITATION.cff
-├── requirements.txt
-├── environment.yml
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── metadata/
-├── scripts/
-├── src/
-├── results/
-│   ├── figures/
-│   ├── tables/
-│   └── parameters/
-└── tests/
-```
 
 ## Citation
 
