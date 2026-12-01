@@ -76,20 +76,30 @@ Age and body weight columns are synthetic descriptive variables. They are not us
 
 ### One-compartment oral model
 
-For first-order absorption and elimination:
+For first-order absorption and elimination, the plasma concentration is described by:
 
-\[
-C(t)=\frac{Dose}{V/F}\frac{K_a}{K_a-K_e}
+$$
+C(t)=\frac{\mathrm{Dose}}{V/F}
+\frac{K_a}{K_a-K_e}
 \left(e^{-K_e t}-e^{-K_a t}\right)
-\]
+$$
 
-where:
+where the elimination rate constant is:
 
-\[
+$$
 K_e=\frac{CL/F}{V/F}
-\]
+$$
 
-Because oral bioavailability is not separately known in an oral concentration-time profile, the fitted parameters are expressed as apparent parameters, CL/F and V/F.
+The parameters are:
+
+- $K_a$: First-order absorption rate constant.
+- $K_e$: First-order elimination rate constant.
+- $CL/F$: Apparent clearance.
+- $V/F$: Apparent volume of distribution.
+- $F$: Oral bioavailability.
+- $t$: Time after drug administration.
+
+Because oral bioavailability is not separately known from an oral concentration-time profile, the fitted parameters are expressed as apparent parameters, $CL/F$ and $V/F$.
 
 ### Two-compartment oral model
 
