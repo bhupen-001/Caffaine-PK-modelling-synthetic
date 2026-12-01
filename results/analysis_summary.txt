@@ -1,0 +1,9 @@
+SYNTHETIC DATA ANALYSIS - NOT CLINICAL EVIDENCE
+Subjects: 30
+Observations: 420
+Dose: 100 mg orally (simulated)
+One-compartment mean-profile estimates: Ka=1.656 1/h, CL/F=5.416 L/h, V/F=38.98 L
+Two-compartment mean-profile RMSE: 0.012341 mg/L
+One-compartment mean-profile RMSE: 0.012492 mg/L
+NCA half-life from mean profile: 5.197 h
+Interpretation: the data were generated from a one-compartment oral model; model comparison is a computational recovery exercise.

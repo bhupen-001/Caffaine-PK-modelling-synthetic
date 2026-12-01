@@ -1,0 +1,2 @@
+analysis_population,Cmax_mg_L,Tmax_h,AUC_0_last_mg_h_L,lambda_z_per_h,half_life_h,AUC_extra_mg_h_L,AUC_0_inf_mg_h_L,AUC_extrapolated_percent,CL_over_F_from_AUC_L_h,terminal_r_squared
+synthetic cohort mean profile,2.0318141966666667,1.5,18.0274013636,0.13336943527647618,5.197196637468279,0.8083576971228453,18.835759060722843,4.2916120052123015,5.309050709218532,0.9998420153481129

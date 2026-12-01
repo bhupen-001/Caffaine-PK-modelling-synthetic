@@ -1,0 +1,4 @@
+parameter,simulation_typical_value,estimated_from_mean_profile,relative_error_percent
+Ka_per_h,1.6,1.6562379830087006,3.5148739380437832
+CL_over_F_L_h,5.5,5.416292134836076,-1.5219611847986187
+V_over_F_L,40.0,38.977330941733015,-2.5566726456674616

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you reuse the code or synthetic dataset. Replace the repository URL and author details before publishing."
+title: "Synthetic Caffeine Pharmacokinetic Modeling with Python"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: https://github.com/YOUR-USERNAME/caffeine-pk-modeling-synthetic

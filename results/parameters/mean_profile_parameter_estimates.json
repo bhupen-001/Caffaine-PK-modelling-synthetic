@@ -1,0 +1,20 @@
+{
+  "one_compartment": {
+    "Ka_per_h": 1.6562379830087006,
+    "CL_over_F_L_h": 5.416292134836076,
+    "V_over_F_L": 38.977330941733015,
+    "Ke_per_h": 0.1389600571402095,
+    "half_life_h": 4.988103738764051,
+    "RMSE_mg_L": 0.012492209756896779
+  },
+  "two_compartment": {
+    "Ka_per_h": 1.6497260256483646,
+    "CL_over_F_L_h": 4.614534183479031,
+    "Q_over_F_L_h": 0.8307040247016279,
+    "Vc_over_F_L": 38.88678351338129,
+    "Vp_over_F_L": 230.1910133950847,
+    "RMSE_mg_L": 0.012341404660443417
+  },
+  "one_compartment_success": true,
+  "two_compartment_success": true
+}

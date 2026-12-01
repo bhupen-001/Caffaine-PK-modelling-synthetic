@@ -1,0 +1,2 @@
+n_subjects,n_observations,n_unique_sampling_times,missing_values,negative_concentrations,minimum_concentration_mg_L,maximum_concentration_mg_L,predose_nonzero_observations
+30,420,14,0,0,0.0,2.7496104,0
