@@ -143,6 +143,33 @@ The main outputs are written to `results/`:
 - `parameters/mean_profile_parameter_estimates.json`
 - `analysis_summary.txt`
 
+## Results and Visualizations
+
+### 1. Synthetic Concentration-Time Profiles
+
+Individual caffeine concentration-time profiles for 30 simulated subjects.
+
+![Synthetic Subject Profiles](results/figures/01_synthetic_subject_profiles.png)
+
+### 2. One-Compartment vs Two-Compartment Model
+
+Comparison of experimental (synthetic) mean concentrations with predictions from both compartmental models.
+
+![Model Comparison](results/figures/02_model_fits.png)
+
+### 3. Model Residual Analysis
+
+Residual diagnostics for the one-compartment model.
+
+![Residual Analysis](results/figures/03_one_compartment_residuals.png)
+
+### 4. Individual Pharmacokinetic Parameter Distributions
+
+Distribution of estimated pharmacokinetic parameters (Ka, CL/F and V/F) across simulated subjects.
+
+![PK Parameter Distributions](results/figures/04_individual_parameter_distributions.png)
+
+
 ## Interpretation guidance
 
 - **Cmax and Tmax** describe the maximum observed concentration and its sampling time.
